@@ -1,0 +1,17 @@
+{
+  "name": "Shopee Pro Margem",
+  "short_name": "ShopeeCalc",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f6f6f9",
+  "theme_color": "#ee4d2d",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5653/5653511.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
